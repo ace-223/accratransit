@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-line-red: #DC2626;
+  --color-line-blue: #2563EB;
+  --color-line-gold: #D97706;
+  --color-line-green: #16A34A;
+}
